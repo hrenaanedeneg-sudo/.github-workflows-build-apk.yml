@@ -38,5 +38,4 @@ jobs:
       with:
         name: fitspot-debug-apk
         path: build/app/outputs/flutter-apk/app-debug.apk
-        retention-days: 30
-        
+        retenti
